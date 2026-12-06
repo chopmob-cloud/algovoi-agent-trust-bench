@@ -3,8 +3,8 @@
   "metric": "parameter_instances",
   "note": "Instance counts from test_results.xml. Independence is counted per distinct test function under independent_behaviours; instances are evidence volume and are never added to it.",
   "instances": {
-    "collected": 1288,
-    "passed": 1262,
+    "collected": 1323,
+    "passed": 1297,
     "failed": 0,
     "errors": 0,
     "skipped": 1,
@@ -35,13 +35,17 @@
     "test_audit_verifier_bundle": 14,
     "test_audit_verifier_gaps": 29,
     "test_avm_proofpack_bundles": 19,
+    "test_bench_402_emission": 1,
+    "test_bench_mcp_pricing": 4,
     "test_binding_refs": 34,
     "test_bpverify_range_proof": 21,
+    "test_bubble_sandbox": 21,
     "test_caip_edge_vectors": 102,
     "test_compliance_gate_screening": 12,
     "test_doc_archive_crypto": 13,
     "test_doc_archive_receipts": 28,
     "test_doc_archive_recovery": 22,
+    "test_event_log_run_id": 2,
     "test_fapi_messagesigning_corpus": 27,
     "test_federation_and_refs": 25,
     "test_jcs_edge_vectors": 10,
@@ -71,6 +75,7 @@
     "test_substrate_settlement_binding_extra": 12,
     "test_totp_conformance": 23,
     "test_webbotauth_corpus": 27,
+    "test_x402_challenge_v2": 7,
     "test_zkp_receipts": 14
   },
   "components": [
@@ -111,6 +116,7 @@
     "algovoi-zkp-receipt 0.1.1 (source build, not published, ZKP receipt verification)",
     "algovoi-bpverify 0.1.0 (native extension built from source with maturin, not published, zero-knowledge range proofs)",
     "ap2 sdk (unpublished source checkout)",
-    "live agent-trust-bench site"
+    "live agent-trust-bench site",
+    "algovoi-bubble 0.2.0 (source checkout, unpublished; ATB_BUBBLE_SRC)"
   ]
 }

@@ -47,7 +47,8 @@
     "algovoi-zkp-receipt 0.1.1 (source build, not published, ZKP receipt verification)",
     "algovoi-bpverify 0.1.0 (native extension built from source with maturin, not published, zero-knowledge range proofs)",
     "ap2 sdk (unpublished source checkout)",
-    "live agent-trust-bench site"
+    "live agent-trust-bench site",
+    "algovoi-bubble 0.2.0 (source checkout, unpublished; ATB_BUBBLE_SRC)"
   ],
   "evidence_consistency": "results match the XML",
   "attribution": {
@@ -61,12 +62,12 @@
   "target": 1000,
   "allocated_named_procedures": 1086,
   "independent_behaviours": {
-    "distinct_functions": 859,
+    "distinct_functions": 894,
     "states": {
-      "In Place": 841,
+      "In Place": 876,
       "Not In Place": 18,
       "Not Applicable": 0,
-      "Not Tested": 141
+      "Not Tested": 106
     },
     "partial_coverage": [
       "test_webbotauth_corpus.test_wba_directory_ssrf"
@@ -255,8 +256,8 @@
     ]
   },
   "parameter_instances": {
-    "total": 1288,
-    "passed": 1262,
+    "total": 1323,
+    "passed": 1297,
     "failed": 0,
     "errors": 0,
     "skipped": 1,
@@ -283,13 +284,17 @@
       "test_audit_verifier_bundle": 14,
       "test_audit_verifier_gaps": 29,
       "test_avm_proofpack_bundles": 19,
+      "test_bench_402_emission": 1,
+      "test_bench_mcp_pricing": 4,
       "test_binding_refs": 34,
       "test_bpverify_range_proof": 21,
+      "test_bubble_sandbox": 21,
       "test_caip_edge_vectors": 102,
       "test_compliance_gate_screening": 12,
       "test_doc_archive_crypto": 13,
       "test_doc_archive_receipts": 28,
       "test_doc_archive_recovery": 22,
+      "test_event_log_run_id": 2,
       "test_fapi_messagesigning_corpus": 27,
       "test_federation_and_refs": 25,
       "test_jcs_edge_vectors": 10,
@@ -319,6 +324,7 @@
       "test_substrate_settlement_binding_extra": 12,
       "test_totp_conformance": 23,
       "test_webbotauth_corpus": 27,
+      "test_x402_challenge_v2": 7,
       "test_zkp_receipts": 14
     }
   },

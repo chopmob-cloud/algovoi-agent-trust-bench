@@ -5,10 +5,10 @@ from real test evidence.
 
 ## What it shows
 
-841 independent behaviours In Place, 18 Not In Place, 0 Not Applicable, and 141 Not
+876 independent behaviours In Place, 18 Not In Place, 0 Not Applicable, and 106 Not
 Tested against a 1000 target. Independence is counted per distinct test function:
-test_results.xml holds 859 distinct functions and 1,288 parameter instances from a real
-pytest run (1,262 instance passes, 0 failures, 0 errors, 1 skip, 25 strict xfail, exit 0).
+test_results.xml holds 894 distinct functions and 1,323 parameter instances from a real
+pytest run (1,297 instance passes, 0 failures, 0 errors, 1 skip, 25 strict xfail, exit 0).
 Instances are evidence volume and are never added to the behaviour count, so a function
 run over 102 vectors is one behaviour, not 102.
 
@@ -91,9 +91,9 @@ receipts, settlement attestations and the A2A journey adapter were 0.1.0 and are
 0.1.1. Several unpublished components were also older in their installed metadata than
 in their source tree, and compliance-gate and federation-validator were imported by
 tests but missing from this list. This run describes the published releases and the
-current source trees, and every test passes against them. The same 859 functions
-appear in the workstation run and the container run, with identical pass, skip and
-xfail counts per function.
+current source trees, and every test passes against them. The map is built from the
+workstation run; the clean-room gate re-runs the same suite in a container and compares
+per function before any figure is republished.
 
 The container recipe is not published here because it builds an unpublished
 internal package. The module count and the instance count per module are in the
@@ -124,8 +124,8 @@ deployment fails the check rather than passing quietly. Run it with
 Fifteen behaviours in test_atb_site_live check the deployed bench over HTTP. When the
 site is unreachable they skip with a stated reason and do not pass. Under this
 document's own rule a function whose every instance is skipped is Not Applicable, so a
-run with no route to the site would read 826 In Place, 15 Not Applicable, 18 Not In
-Place and 141 Not Tested, with 1,247 passed and 16 skipped, and not the 841 and 1,262
+run with no route to the site would read 861 In Place, 15 Not Applicable, 18 Not In
+Place and 106 Not Tested, with 1,282 passed and 16 skipped, and not the 876 and 1,297
 published here. This was measured by running the suite with an unroutable proxy and
 applying the stated rule to the resulting junit file. The published figures are from a
 run that reached the site. The emitter refuses to publish when the results file and

@@ -44,13 +44,13 @@ Sweeping a profile is not the same as testing it. `atb-coverage/` is the separat
 
 | Measure | Value |
 |---|---|
-| Distinct test functions | 859 |
-| Behaviours in place | 841 |
+| Distinct test functions | 894 |
+| Behaviours in place | 876 |
 | Not in place | 18 |
-| Not yet tested | 141 |
+| Not yet tested | 106 |
 | Target | 1000 |
 
-So **141 named behaviours have no executable test yet** — that is the untested work, counted. It is a different number from the profile count and must not be conflated with it.
+So **106 named behaviours have no executable test yet** — that is the untested work, counted. It is a different number from the profile count and must not be conflated with it.
 
 Source: `atb-coverage/coverage_report.json` (standard 0.0.1-seed).
 

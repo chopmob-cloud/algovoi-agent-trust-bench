@@ -3,8 +3,8 @@
   "metric": "parameter_instances",
   "note": "Instance counts from test_results.xml. Independence is counted per distinct test function under independent_behaviours; instances are evidence volume and are never added to it.",
   "instances": {
-    "collected": 1323,
-    "passed": 1297,
+    "collected": 1330,
+    "passed": 1304,
     "failed": 0,
     "errors": 0,
     "skipped": 1,
@@ -61,6 +61,7 @@
     "test_payment_receipts": 33,
     "test_pqc_mldsa_corpus": 9,
     "test_receipt_verifier_jws_errors": 14,
+    "test_reference_agent": 7,
     "test_revocation_and_cancellation": 31,
     "test_rfc9421_cose_corpus": 21,
     "test_rfc9421_jws_corpus": 29,
@@ -117,6 +118,7 @@
     "algovoi-bpverify 0.1.0 (native extension built from source with maturin, not published, zero-knowledge range proofs)",
     "ap2 sdk (unpublished source checkout)",
     "live agent-trust-bench site",
-    "algovoi-bubble 0.2.0 (source checkout, unpublished; ATB_BUBBLE_SRC)"
+    "algovoi-bubble 0.2.0 (source checkout, unpublished; ATB_BUBBLE_SRC)",
+    "algovoi-reference-agent 0.1.0 (editable source checkout, not a published wheel)"
   ]
 }

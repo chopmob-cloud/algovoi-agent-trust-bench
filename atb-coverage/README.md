@@ -5,10 +5,10 @@ from real test evidence.
 
 ## What it shows
 
-876 independent behaviours In Place, 18 Not In Place, 0 Not Applicable, and 106 Not
+883 independent behaviours In Place, 18 Not In Place, 0 Not Applicable, and 99 Not
 Tested against a 1000 target. Independence is counted per distinct test function:
-test_results.xml holds 894 distinct functions and 1,323 parameter instances from a real
-pytest run (1,297 instance passes, 0 failures, 0 errors, 1 skip, 25 strict xfail, exit 0).
+test_results.xml holds 901 distinct functions and 1,330 parameter instances from a real
+pytest run (1,304 instance passes, 0 failures, 0 errors, 1 skip, 25 strict xfail, exit 0).
 Instances are evidence volume and are never added to the behaviour count, so a function
 run over 102 vectors is one behaviour, not 102.
 
@@ -124,8 +124,8 @@ deployment fails the check rather than passing quietly. Run it with
 Fifteen behaviours in test_atb_site_live check the deployed bench over HTTP. When the
 site is unreachable they skip with a stated reason and do not pass. Under this
 document's own rule a function whose every instance is skipped is Not Applicable, so a
-run with no route to the site would read 861 In Place, 15 Not Applicable, 18 Not In
-Place and 106 Not Tested, with 1,282 passed and 16 skipped, and not the 876 and 1,297
+run with no route to the site would read 868 In Place, 15 Not Applicable, 18 Not In
+Place and 99 Not Tested, with 1,289 passed and 16 skipped, and not the 883 and 1,304
 published here. This was measured by running the suite with an unroutable proxy and
 applying the stated rule to the resulting junit file. The published figures are from a
 run that reached the site. The emitter refuses to publish when the results file and

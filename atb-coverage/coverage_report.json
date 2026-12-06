@@ -48,7 +48,8 @@
     "algovoi-bpverify 0.1.0 (native extension built from source with maturin, not published, zero-knowledge range proofs)",
     "ap2 sdk (unpublished source checkout)",
     "live agent-trust-bench site",
-    "algovoi-bubble 0.2.0 (source checkout, unpublished; ATB_BUBBLE_SRC)"
+    "algovoi-bubble 0.2.0 (source checkout, unpublished; ATB_BUBBLE_SRC)",
+    "algovoi-reference-agent 0.1.0 (editable source checkout, not a published wheel)"
   ],
   "evidence_consistency": "results match the XML",
   "attribution": {
@@ -62,12 +63,12 @@
   "target": 1000,
   "allocated_named_procedures": 1086,
   "independent_behaviours": {
-    "distinct_functions": 894,
+    "distinct_functions": 901,
     "states": {
-      "In Place": 876,
+      "In Place": 883,
       "Not In Place": 18,
       "Not Applicable": 0,
-      "Not Tested": 106
+      "Not Tested": 99
     },
     "partial_coverage": [
       "test_webbotauth_corpus.test_wba_directory_ssrf"
@@ -256,8 +257,8 @@
     ]
   },
   "parameter_instances": {
-    "total": 1323,
-    "passed": 1297,
+    "total": 1330,
+    "passed": 1304,
     "failed": 0,
     "errors": 0,
     "skipped": 1,
@@ -310,6 +311,7 @@
       "test_payment_receipts": 33,
       "test_pqc_mldsa_corpus": 9,
       "test_receipt_verifier_jws_errors": 14,
+      "test_reference_agent": 7,
       "test_revocation_and_cancellation": 31,
       "test_rfc9421_cose_corpus": 21,
       "test_rfc9421_jws_corpus": 29,
